@@ -1,10 +1,10 @@
 /* Supermarket POS System - Custom Styles */
 
 :root {
-    --bg-primary: #111827;
-    --bg-secondary: #1f2937;
-    --bg-tertiary: #374151;
-    --border-color: #374151;
+    --bg-primary: #1e293b;
+    --bg-secondary: #374151;
+    --bg-tertiary: #4b5563;
+    --border-color: #6b7280;
     --text-primary: #f3f4f6;
     --text-secondary: #9ca3af;
     --text-muted: #6b7280;
@@ -48,7 +48,7 @@ body {
 .bg-gray-700 { background-color: var(--bg-tertiary) !important; }
 .bg-gray-800 { background-color: var(--bg-secondary) !important; }
 .bg-gray-900 { background-color: var(--bg-primary) !important; }
-.border-gray-600 { border-color: #4b5563 !important; }
+.border-gray-600 { border-color: var(--border-color) !important; }
 .border-gray-700 { border-color: var(--border-color) !important; }
 .text-gray-300 { color: #d1d5db !important; }
 .text-gray-400 { color: var(--text-secondary) !important; }
@@ -90,7 +90,7 @@ body {
 /* Form controls */
 .form-control, .form-select {
     background: var(--bg-tertiary);
-    border-color: #4b5563;
+    border-color: var(--border-color);
     color: var(--text-primary);
 }
 .form-control:focus, .form-select:focus {
@@ -152,7 +152,7 @@ body {
     border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-    background: #4b5563;
+    background: var(--border-color);
 }
 
 /* Alert customization */
