@@ -1,0 +1,16 @@
+name,description,barcode,sku,category_id,unit_price,cost_price,unit,reorder_level,supplier,initial_stock
+"Milo (500g)","Milo Chocolate Malt Drink 500g","6150000000010","MLO001",1,3500.00,2800.00,pcs,10,"Nestle Nigeria",50
+"Peak Milk (400g)","Peak Full Cream Milk Powder 400g","6150000000027","PMK001",4,3200.00,2500.00,pcs,10,"FrieslandCampina",40
+"Indomie Noodles (Carton)","Indomie Instant Noodles Chicken Flavor Carton","6150000000034","IND001",6,7200.00,5800.00,pcs,5,"Dufil Prima",30
+"Coca-Cola (50cl)","Coca-Cola Soft Drink 50cl Bottle","6150000000041","COC001",1,250.00,180.00,pcs,50,"Nigerian Bottling Company",200
+"Dano Milk (1L)","Dano Full Cream Milk 1L Tetra Pack","6150000000058","DNO001",4,1800.00,1400.00,pcs,10,"Arla Foods",35
+"Power Oil (1L)","Power Vegetable Oil 1L Bottle","6150000000065","PWO001",9,2500.00,2000.00,pcs,10,"PZ Wilmar",25
+"Dettol Soap (150g)","Dettol Antibacterial Soap 150g","6150000000072","DET001",10,650.00,480.00,pcs,15,"Reckitt Benckiser",60
+"Bread (Sliced)","Fresh Sliced Bread 500g","6150000000089","BRD001",2,850.00,600.00,pcs,20,"Local Bakery",30
+"Pepsi (50cl)","Pepsi Cola 50cl Bottle","6150000000096","PPS001",1,250.00,180.00,pcs,50,"7Up Bottling Company",200
+"Golden Morn (500g)","Golden Morn Cereal 500g Pack","6150000000102","GDM001",6,2800.00,2200.00,pcs,10,"Nestle Nigeria",20
+"Tomato Paste (100g)","Gino Tomato Paste 100g Tin","6150000000119","TMP001",3,450.00,320.00,pcs,30,"Gino",100
+"Peak Yoghurt (1L)","Peak Fruit Yoghurt Strawberry 1L","6150000000126","PYG001",4,2200.00,1700.00,pcs,10,"FrieslandCampina",15
+"Cerelac (1kg)","Cerelac Baby Cereal Wheat 1kg","6150000000133","CRL001",6,4200.00,3400.00,pcs,5,"Nestle Nigeria",12
+"Harpic (500ml)","Harpic Toilet Cleaner 500ml","6150000000140","HRP001",9,950.00,720.00,pcs,15,"Reckitt Benckiser",40
+"Closeup Toothpaste","Closeup Red Hot Toothpaste 100g","6150000000157","CLP001",10,750.00,550.00,pcs,20,"Unilever",45
